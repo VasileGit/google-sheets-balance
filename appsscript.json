@@ -1,0 +1,18 @@
+{
+  "timeZone": "Europe/Bucharest",
+  "runtimeVersion": "V8",
+  "sheets": {
+    "macros": [
+      {
+        "menuName": "Sort expenses descending",
+        "functionName": "sortExpensesDescending",
+        "defaultShortcut": "Ctrl+Alt+Shift+1"
+      },
+      {
+        "menuName": "Sort observations",
+        "functionName": "sortObservations",
+        "defaultShortcut": "Ctrl+Alt+Shift+2"
+      }
+    ]
+  }
+}

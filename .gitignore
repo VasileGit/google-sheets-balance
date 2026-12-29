@@ -1,0 +1,14 @@
+# Archived implementations
+archive/
+
+# Local development
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local Apps Script configuration
+.clasp.json
+.clasprc.json
