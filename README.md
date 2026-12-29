@@ -2,11 +2,23 @@
 
 Balance is a Google Apps Script project for tracking planned and actual expenses in a monthly spreadsheet. Enter an amount beside a description, mark paid amounts in bold, and search across the year from the **Balance** menu.
 
-## Try it with sample data
+## Try the sample workbook
 
-1. In a blank Google Sheet, name the first tab `Jan` and open **Extensions → Apps Script**.
+[Download Balance sample.ods](Balance%20sample.ods) for a fictional household’s December budget in USD. The `Dec` tab includes income, recurring bills, groceries and savings. The workbook contains sample values only. Install the scripts below to use the Balance menu and custom functions.
+
+1. Import the downloaded file into Google Sheets as a new spreadsheet. Keep the tab name `Dec`.
+2. Follow the [script setup](#script-setup) below.
+3. Add a blank tab named `Report`, select A1 and choose **Balance → List my purchases**. Authorize the script if prompted.
+4. Search for `groceries`. You should see four purchases in A2:B5 totaling **$335.37**.
+
+## Script setup
+
+1. Open **Extensions → Apps Script** in the imported spreadsheet or a blank Google Sheet.
 2. Create five script files named `app`, `config`, `expenses`, `purchases` and `utils`. Copy the matching `.gs.js` files into them, save and reload the spreadsheet. The Balance menu works without shortcut setup.
-3. Enter these fictional values in C1:D4. Apply bold to C2 only.
+
+## Try the formulas in a blank spreadsheet
+
+After installing the scripts, name the first tab `Jan` and enter these fictional values in C1:D4. Apply bold to C2 only. Try the formulas below in cells outside the sample range.
 
 | Amount | Description |
 | ---: | --- |
@@ -23,7 +35,7 @@ Balance is a Google Apps Script project for tracking planned and actual expenses
 
 If your locale uses semicolons between arguments, keep the comma inside the quoted search text. Formatting changes alone may require re-entering the formula to refresh the result.
 
-4. Create a separate tab named `Report`, select A1 and choose **Balance → List my purchases**. Authorize the script if prompted. Search for `groceries`. Expect two rows in A2:B3 with amounts, descriptions and the source month.
+To test the report with this smaller example, create a separate tab named `Report`, select A1 and choose **Balance → List my purchases**. Search for `groceries`. Expect two rows in A2:B3 with amounts, descriptions and the source month.
 
 ## How it works
 
